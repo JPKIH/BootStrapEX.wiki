@@ -37,8 +37,7 @@ Invalid Username and Passwrod가 빨간 색으로 나타난다. errorMsg를 출�
 ![adminpage](https://user-images.githubusercontent.com/38847675/55526405-f5965580-56cf-11e9-9abe-64db3bdc0134.JPG) 
 
 ProductInventory는 하이퍼링크로 처리되어 그 글자를 누르면 ProductInventory페이지로 이동한다.       
-                                                                                                                                                                                                                                                             
-                                                                                                                         8. ProductInventory
+                                                                                                                                                                                                                                                           8. ProductInventory
 ![productInventory](https://user-images.githubusercontent.com/38847675/55526423-047d0800-56d0-11e9-8f21-11a9ddedecb3.JPG) 
 
 product표에 끝에 삭제와 수정이 가능하도록 버튼이 추가되었다.                                                                 
@@ -48,18 +47,15 @@ product표에 끝에 삭제와 수정이 가능하도록 버튼이 추가되었�
 ![delete](https://user-images.githubusercontent.com/38847675/55526441-18286e80-56d0-11e9-8862-6e2d6d381a94.JPG)          
 
 삭제버튼을 누르면 내부적으로 /admin/productInventory/deleteProduct로 이동하게 되어 AdminController에서는 productService의 deleteProduct함수를 호출하여 productDao에서 delete연산을 할 수 있도록 한다. 그후 redirect로 product페이지가 나타나게 한다.    
-                                                                                                                        
                                                                                                                         10. 수정
 ![update](https://user-images.githubusercontent.com/38847675/55526459-25455d80-56d0-11e9-88f1-0089ae052c19.JPG)
 ![update2](https://user-images.githubusercontent.com/38847675/55526472-32fae300-56d0-11e9-8dc9-a19ed5d0f15d.JPG)         
 
 수정할 수 있는 창이다. /admin/productInventory/updateProduct에 get방식으로 이동하여 AdminController에서는 updateProduct함수를 통해 해당 id의 product를 db로부터 받아와 model에 설정후 updateProduct로 넘긴다. updateProduct.jsp에는 기존의 입력창에 해당 상품의 정보가 담겨진 채 나타난다. 수정 후 submit버튼을 누르면 /admin/productInventory/updateProduct에 post방식으로 이동하여 AdminController의 updateProductPost함수를 통해 db의 내용까지 update시킨다.                                                 
-                                                                                                                        
                                                                                                                         11. 로그아웃
 ![logout](https://user-images.githubusercontent.com/38847675/55526487-4148ff00-56d0-11e9-8885-1a244d610fd8.JPG)          
 
 로그인창에 logoutMsg가 첨가되어 나타난다                                                                                   
-                                                                                                                        
                                                                                                                         12. 일반계정 로그인
 ![doyeon](https://user-images.githubusercontent.com/38847675/55526499-4e65ee00-56d0-11e9-9d34-79cfbd4fb4b1.JPG)       
  
