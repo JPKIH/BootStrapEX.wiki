@@ -25,12 +25,12 @@ jsp파일에서는 product.name으로 접근해서 출력하게 했다.
 /login화면이다.
 login.jsp코드에서 보면 username과 pwd를 입력하게 되고 hidden으로 csrf토큰도 넘겨주어 패스워드의 암호화를 만든다. 또한 코드상단의 <c:if>를 이용하여 errorMsg나 logoutMsg가 있으면 나타나게 했다. 이는 잘못 로그인되었으면 모델을 통해 errorMsg가 넘어오기 때문이고 로그아웃이 되면 logoutMsg가 model을 통해 넘어오기 때문이다.                                                                    
                                                                                                                          5. 없는 계정으로 로그인시
-![wronglogin](https://user-images.githubusercontent.com/38847675/55526382-dd263b00-56cf-11e9-8ee2-99a65afa45f9.JPG)
-
+![wronglogin](https://user-images.githubusercontent.com/38847675/55526382-dd263b00-56cf-11e9-8ee2-99a65afa45f9.JPG) 
+ 
 Invalid Username and Passwrod가 빨간 색으로 나타난다. errorMsg를 출력한 것이다.       
                                                                                                                          6. admin계정 접속시
-![admin](https://user-images.githubusercontent.com/38847675/55526389-eadbc080-56cf-11e9-858a-b7ac82d63a27.JPG)
- 
+![admin](https://user-images.githubusercontent.com/38847675/55526389-eadbc080-56cf-11e9-858a-b7ac82d63a27.JPG)           
+
 로그인에서 admin, helloadmin으로 접속하면 메뉴에 Admin Page와 logout이 나타나고, doyeon, hellodoyeon으로 접속하면 메뉴에 logout만 나타난다. 이는 menu.jsp코드에서 <c:if>를 사용하여 로그인된 계정에 따라 달리 나타나도록 작성했기 때문이다.                     
                                                                                                                          
  7. AdminPage
@@ -39,28 +39,28 @@ Invalid Username and Passwrod가 빨간 색으로 나타난다. errorMsg를 출�
 ProductInventory는 하이퍼링크로 처리되어 그 글자를 누르면 ProductInventory페이지로 이동한다.       
                                                                                                                                                                                                                                                              
                                                                                                                          8. ProductInventory
-![productInventory](https://user-images.githubusercontent.com/38847675/55526423-047d0800-56d0-11e9-8f21-11a9ddedecb3.JPG)
+![productInventory](https://user-images.githubusercontent.com/38847675/55526423-047d0800-56d0-11e9-8f21-11a9ddedecb3.JPG) 
 
 product표에 끝에 삭제와 수정이 가능하도록 버튼이 추가되었다.                                                                 
                                                                                                                          
                                                                                                                          
  9. 삭제
-![delete](https://user-images.githubusercontent.com/38847675/55526441-18286e80-56d0-11e9-8862-6e2d6d381a94.JPG)
+![delete](https://user-images.githubusercontent.com/38847675/55526441-18286e80-56d0-11e9-8862-6e2d6d381a94.JPG)          
 
 삭제버튼을 누르면 내부적으로 /admin/productInventory/deleteProduct로 이동하게 되어 AdminController에서는 productService의 deleteProduct함수를 호출하여 productDao에서 delete연산을 할 수 있도록 한다. 그후 redirect로 product페이지가 나타나게 한다.    
                                                                                                                         
                                                                                                                         10. 수정
 ![update](https://user-images.githubusercontent.com/38847675/55526459-25455d80-56d0-11e9-88f1-0089ae052c19.JPG)
-![update2](https://user-images.githubusercontent.com/38847675/55526472-32fae300-56d0-11e9-8dc9-a19ed5d0f15d.JPG)
+![update2](https://user-images.githubusercontent.com/38847675/55526472-32fae300-56d0-11e9-8dc9-a19ed5d0f15d.JPG)         
 
 수정할 수 있는 창이다. /admin/productInventory/updateProduct에 get방식으로 이동하여 AdminController에서는 updateProduct함수를 통해 해당 id의 product를 db로부터 받아와 model에 설정후 updateProduct로 넘긴다. updateProduct.jsp에는 기존의 입력창에 해당 상품의 정보가 담겨진 채 나타난다. 수정 후 submit버튼을 누르면 /admin/productInventory/updateProduct에 post방식으로 이동하여 AdminController의 updateProductPost함수를 통해 db의 내용까지 update시킨다.                                                 
                                                                                                                         
                                                                                                                         11. 로그아웃
-![logout](https://user-images.githubusercontent.com/38847675/55526487-4148ff00-56d0-11e9-8885-1a244d610fd8.JPG)
+![logout](https://user-images.githubusercontent.com/38847675/55526487-4148ff00-56d0-11e9-8885-1a244d610fd8.JPG)          
 
 로그인창에 logoutMsg가 첨가되어 나타난다                                                                                   
                                                                                                                         
                                                                                                                         12. 일반계정 로그인
-![doyeon](https://user-images.githubusercontent.com/38847675/55526499-4e65ee00-56d0-11e9-9d34-79cfbd4fb4b1.JPG)
-
+![doyeon](https://user-images.githubusercontent.com/38847675/55526499-4e65ee00-56d0-11e9-9d34-79cfbd4fb4b1.JPG)       
+ 
 Admin Page가 나타나지 않는다.
