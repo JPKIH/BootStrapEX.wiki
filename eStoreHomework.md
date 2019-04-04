@@ -15,8 +15,9 @@ jsp파일에서는 product.name으로 접근해서 출력하게 했다.
 4. login
 ![login](./image/login.jpeg)
 /login화면이다.
-login.jsp코드에서 보면 username과 pwd를 입력하게 되고 hidden으로 csrf토큰도 넘겨주어 패스워드의 암호화를 만든다. 또한 코드상단의 <c:if>를 이용하여 errorMsg나 logoutMsg가 있으면 나타나게 했다. 이는 잘못 로그인되었으면 모델을 통해 errorMsg가 넘어오기 때문이고 로그아웃이 되면 logoutMsg가 model을 통해 넘어오기 때문이다.5. 없는 계정으로 로그인시
-5.![wronglogin](./image/wronglogin.jpeg)
+login.jsp코드에서 보면 username과 pwd를 입력하게 되고 hidden으로 csrf토큰도 넘겨주어 패스워드의 암호화를 만든다. 또한 코드상단의 <c:if>를 이용하여 errorMsg나 logoutMsg가 있으면 나타나게 했다. 이는 잘못 로그인되었으면 모델을 통해 errorMsg가 넘어오기 때문이고 로그아웃이 되면 logoutMsg가 model을 통해 넘어오기 때문이다.
+5. 없는 계정으로 로그인시
+![wronglogin](./image/wronglogin.jpeg)
 6. admin계정 접속시
 ![admin](./image/admin.jpeg)
  로그인에서 admin, helloadmin으로 접속하면 메뉴에 Admin Page와 logout이 나타나고, doyeon, hellodoyeon으로 접속하면 메뉴에 logout만 나타난다. 이는 menu.jsp코드에서 <c:if>를 사용하여 로그인된 계정에 따라 달리 나타나도록 작성했기 때문이다.
