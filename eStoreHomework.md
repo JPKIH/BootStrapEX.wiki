@@ -1,5 +1,5 @@
 1. Home
-![home](./git/image/home.JPG)
+![home](https://user-images.githubusercontent.com/38847675/55526268-5e310280-56cf-11e9-96d4-6fabbc78d213.JPG)
 
 접속하자마자 나오는 화면이다. 
 2. products
