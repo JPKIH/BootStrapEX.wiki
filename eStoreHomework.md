@@ -1,5 +1,5 @@
 1. Home
-![home](.image/home.jpeg)
+![home](./git/image/home.JPG)
 
 접속하자마자 나오는 화면이다. 
 2. products
