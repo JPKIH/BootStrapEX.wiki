@@ -1,5 +1,6 @@
 1. Home
 ![home](.image/home.jpeg)
+
 접속하자마자 나오는 화면이다. 
 2. products
 ![products](.image/products.jpeg)
